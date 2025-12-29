@@ -1,0 +1,47 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.dashboard {
+    display: flex;
+    height: 100vh;
+}
+
+.dash-name {
+    background-color: brown;
+    color: white;
+    margin: 25px;
+    padding: 25px;
+
+}
+
+.dash-name p {
+    font-size: 15px;
+    color: gold;
+    padding: 15px;
+}
+
+.sub-dash {
+    padding: 15px;
+    margin-bottom: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}
+
+.link {
+    color: white;
+    padding: 5px;
+    text-decoration: none;
+
+}
+
+.dash-content {
+    flex: 1;
+    padding: 60px;
+    margin: 80px;
+
+}
